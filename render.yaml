@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: logiciel-de-maths
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
